@@ -1,0 +1,5 @@
+# Defense in depth if Apache exposes the project root. Prefer a vhost with public/ as DocumentRoot.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:src|sql|config|vendor|pruebas|diagramas|docs|frontend|vistas)(?:/|$) - [F,L,NC]
+RewriteRule ^(?:composer\.(?:json|lock)|LEEME\.md|\.git.*)$ - [F,L,NC]

@@ -1,0 +1,7 @@
+/vendor/
+/config/local.php
+/frontend/node_modules/
+/public/app/
+/.env
+*.log
+/pruebas/resultados/
